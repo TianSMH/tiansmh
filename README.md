@@ -1,13 +1,9 @@
-## Hi Every-Nyan 👋
 
-**TianSMH/tiansmh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+<p align="center"><img src="/assets/asa-banner.gif" alt="banner" width="100%" /></p>
 
-- 🔭 I’m currently working on learning this GitHub Flow.
-- 🌱 I’m currently learning my deepest and unbeknownst self.
-- 💬 Ask me about random questions!
-- 📫 How to reach me: @radhin.smh <- Instagram
-- 😄 Pronouns: Hit/Ler
-- ⚡ Fun fact: I like Solace
+## Hi There! 👨‍💻
+I'm Tian, an active Student at University of Singaperbangsa Karawang Majoring in System Information. Active since of 2025 
+- Currently, I'm going in to the curvature of learning lot of sorts.
+- Profound interest in automation.
 
